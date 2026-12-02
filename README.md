@@ -12,7 +12,7 @@ Open to AI Tech Lead, Team Lead and hands-on Engineering Manager roles in Englis
 
 ## What I've shipped
 
-- **Defacta, Lead Engineer (contract, 2026 – now).** An early-stage startup that checks claims and sources with LLMs. I took it from a backend pipeline to a web app and a Chrome extension in production, with accounts, credits and payments. I own the architecture, releases, production support and the choice of models by quality, speed and cost.
+- **Defacta, Lead Engineer (contract, Mar – Nov 2026).** An early-stage startup that checks claims and sources with LLMs. I took it from a backend pipeline to a web app and a Chrome extension in production, with accounts, credits and payments. I owned the architecture, releases, production support and the choice of models by quality, speed and cost.
 - **Adzz, Team Lead (2023 – 2026).** Led four engineers, brought in code review and CI/CD, kept writing code. Designed the LLM content pipeline from scratch and kept business rules in code, not in prompts.
 - **Browser automation at scale.** Playwright jobs that work with thousands of external sites a day, including sites without an API.
 - **Claustrophobia.** Key admin pages went from 2 minutes to 2 seconds after SQL work and caching.
