@@ -1,20 +1,20 @@
 # Igor Markin
 
-**Hands-on AI tech lead.** I take LLM products from an empty repository to paid production and keep them cheap to run.
+**Tech Lead · Team Lead · Senior Full-Stack.** I specialize in LLM systems and AI agents.
 
 - **Adzz:** an LLM content pipeline I designed cut the cost of one article from $40 to $0.50, across 58 projects.
-- **Defacta:** from the first commit to paid plans in 7 months, as the lead engineer in a team of six.
-- 11 years of experience, 3+ years in lead roles.
+- **Defacta:** as the lead engineer in a team of six, took an LLM product to a web app and a Chrome extension in production in 9 months.
+- 6 years in product teams, team lead since 2023, after 5 years of freelance web development.
 
 Israel · remote or hybrid (Haifa area, Tel Aviv) · [LinkedIn](https://www.linkedin.com/in/markin-pro/)
-Russian (native) · English (professional working) · Hebrew (basic, learning)
+Russian (native) · English (professional working) · Hebrew (basic, actively learning)
 
 Open to Tech Lead, Team Lead and Senior Full-Stack roles in LLM systems and AI agents, as employee or contractor.
 
 ## What I've shipped
 
 - **Defacta, Lead Engineer (contract, Mar – Nov 2026).** An early-stage startup that checks claims and sources with LLMs. I took it from a backend pipeline to a web app and a Chrome extension in production, with accounts, credits and payments. I owned the architecture, releases, production support and the choice of models by quality, speed and cost. 347 merged pull requests of my own, 158 reviewed.
-- **Adzz, Team Lead (2023 – 2026).** Led four engineers, brought in code review and CI/CD, kept writing code. Designed the LLM content pipeline from scratch and kept business rules in code, not in prompts.
+- **Adzz, Senior Software Engineer, Team Lead (2023 – 2026).** Joined as a senior engineer and grew into team lead of four. Built the internal platform (CRM, marketplace, QA bots), brought in code review and CI/CD, kept writing code. Designed the LLM content pipeline from scratch and kept business rules in code, not in prompts.
 - **Browser automation at scale.** Playwright jobs that work with thousands of external sites a day, including sites without an API.
 - **Claustrophobia.** Key admin pages went from 2 minutes to under 2 seconds after SQL work and caching.
 
@@ -27,7 +27,6 @@ Open to Tech Lead, Team Lead and Senior Full-Stack roles in LLM systems and AI a
 | [llama.cpp on ARM Mali](https://github.com/igor-markin/llama-cpp-opencl-mali) | An OpenCL backend patch with my own Q8_0 matrix kernel, about 6× faster than the stock one, and [a shim](https://github.com/igor-markin/mali-opencl-hybris) that lets Linux programs use the Android GPU driver (C). |
 | [Hebrew frequency list 2026](https://github.com/igor-markin/hebrew-frequency-list-2026) | The top 3,000 word families of modern Hebrew, counted over 194 million words of speech, subtitles and news with DictaBERT lemmas, with stability checks. |
 | Personal AI assistant (private) | An agent system I use every day: Claude Code agents with my own MCP server (Python, PostgreSQL), hybrid keyword and embedding search, scheduled runs and human approval for risky actions. |
-| [Live Markdown Preview](https://github.com/igor-markin/live-markdown-preview) | A local-first Markdown editor with no backend: drafts in IndexedDB, rendering in a Web Worker, sanitized HTML, conflict detection across tabs. |
 
 Most of my production work lives in private company repositories.
 
