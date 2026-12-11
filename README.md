@@ -1,8 +1,8 @@
 # Igor Markin
 
-**Tech Lead · Team Lead · Senior Full-Stack.** I specialize in LLM systems and AI agents.
+**Tech Lead · Team Lead · Senior Full-Stack.** I build reliable, low-cost LLM agents.
 
-- **Adzz:** an LLM content pipeline I designed cut the cost of one article from $40 to $0.50, across 58 projects.
+- **Adzz:** an LLM content pipeline I designed cut the cost of one article from $40 to $0.50 across 58 projects (my own measurement from API invoices and article volume).
 - **Defacta:** as the lead engineer in a team of six, took an LLM product to a web app and a Chrome extension in production in 9 months.
 - 6 years in product teams, team lead since 2023, after 5 years of freelance web development.
 
@@ -13,7 +13,7 @@ Open to Tech Lead, Team Lead and Senior Full-Stack roles in LLM systems and AI a
 
 ## What I've shipped
 
-- **Defacta, Lead Engineer (contract, Mar – Nov 2026).** An early-stage startup that checks claims and sources with LLMs. I took it from a backend pipeline to a web app and a Chrome extension in production, with accounts, credits and payments. I owned the architecture, releases, production support and the choice of models by quality, speed and cost. 347 merged pull requests of my own, 158 reviewed.
+- **Defacta, Lead Engineer (contract, Mar – Nov 2026).** An early-stage startup that checks claims and sources with LLMs. I took it from a backend pipeline to a web app and a Chrome extension in production, with accounts, credits and payments. I owned the architecture, releases, production support and the choice of models by quality, speed and cost. I reviewed the team's pull requests.
 - **Adzz, Senior Software Engineer, Team Lead (2023 – 2026).** Joined as a senior engineer and grew into team lead of four. Built the internal platform (CRM, marketplace, QA bots), brought in code review and CI/CD, kept writing code. Designed the LLM content pipeline from scratch and kept business rules in code, not in prompts.
 - **Browser automation at scale.** Playwright jobs that work with thousands of external sites a day, including sites without an API.
 - **Claustrophobia.** Key admin pages went from 2 minutes to under 2 seconds after SQL work and caching.
