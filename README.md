@@ -1,6 +1,6 @@
 # Igor Markin
 
-**Senior Full-Stack · Tech Lead.** I build reliable AI systems and products.
+**Senior Full-Stack Engineer · Tech Lead.** I build reliable AI systems and products.
 
 - **Adzz:** an LLM content pipeline I built cut the cost of one article from $40 to $0.50 across 58 projects (my own measurement from API invoices and article volume).
 - **Defacta:** as the lead engineer in a team of seven, took an LLM product to a web app and a Chrome extension in production in 8 months.
