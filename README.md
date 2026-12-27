@@ -1,22 +1,22 @@
 # Igor Markin
 
-**Senior AI Engineer · LLM systems, model evaluation, on-device AI (Python).**
-I take AI products from prototype to production and make them cheap enough to run.
+**Senior AI Engineer · LLM products, AI agents, Python.**
+Six years in product teams, Python and TypeScript. Looking for a hands-on role in an AI product.
 
-- **Adzz:** cut the cost of one article from $40 to $0.50 (80× cheaper) with an LLM content pipeline for 58 active client ad campaigns. Measured from API invoices and article volume.
-- **Defacta:** cut the cost of one fact-check from $1–2 to under $0.02, and its time from about 7 minutes to 1–3, by choosing a model for each pipeline step after comparing quality, speed and cost.
-- **Tirgum:** a free on-device Hebrew-to-Russian translator for live calls. The translated phrase is on screen 0.7–2.1 s after the speaker stops.
+- **Adzz:** cut the cost of one article from $40 to $0.50 with an LLM content pipeline for 58 ad campaigns. Measured from API invoices and article volume.
+- **Defacta:** took an AI fact-checking product from separate scripts to production. Cut one fact-check from $1–2 to under $0.40 and from 7 minutes to 1–3.
+- **Tirgum:** a free on-device Hebrew-to-Russian translator for live calls. The translation is on screen 0.7–2.1 s after the speaker stops. 300+ people are on its beta waitlist.
 
-**Six years in product teams**, Python backend first. Lead engineer at Defacta, an AI fact-checking startup (2026); before that, team lead of six developers at Adzz (2023–2026).
+Israel · hybrid or remote · [LinkedIn](https://www.linkedin.com/in/markin-pro/)
+Russian (native) · English (working language at Adzz) · Hebrew (basic)
 
-Israel · remote or hybrid (Haifa area, Tel Aviv) · [LinkedIn](https://www.linkedin.com/in/markin-pro/)
-Russian (native) · English (working proficiency) · Hebrew (basic)
+**Demo (1:10):** a real call to a clinic's phone menu, translated on an Android phone at real speed. The video is in English; the app translates Hebrew into Russian. Music made with Google Gemini.
 
-<!-- DEMO: put the 60–90 s Tirgum video here when it is recorded, e.g. [![Tirgum live call demo](thumbnail.png)](VIDEO_URL) -->
+https://github.com/user-attachments/assets/5eca9301-5a1f-4a70-8ba3-2117b323af90
 
 ## Flagship project: Tirgum
 
-A translator for live phone calls and meetings that runs fully on my own devices (Mac and Android): no cloud, no paid APIs. I built it for my own calls in Hebrew.
+A translator for live phone calls and meetings that runs fully on my own devices (Mac and Android): no cloud, no paid APIs. I built it after a phone call in Hebrew got me the wrong doctor.
 
 | Repository | What it is |
 | --- | --- |
@@ -33,15 +33,15 @@ What I measured, and how:
 
 ## Experience
 
-- **Defacta, Lead Engineer (Apr – Nov 2026).** AI fact-checking startup: an LLM pipeline that checks claims and sources, delivered as a web app and a Chrome extension. Lead engineer in a seven-person team; owned architecture, infrastructure, releases and the budget for cloud, AI APIs and tools. Built the first working backend in about a month (FastAPI, Postgres), evidence retrieval across three web search APIs, accounts, credits and Stripe billing. Ran it on AWS for under $200 a month; reviewed every pull request before production.
-- **Adzz, Senior Software Engineer, Team Lead (Mar 2023 – Apr 2026).** International performance marketing company. Besides the content pipeline: replaced two people's manual work with Playwright automation across 10,000–20,000 external sites a week; built the team's MCP monorepo of AI tools; built or led 12 internal projects (Node.js, TypeScript, React). Led an on-site team of six developers: code review and CI/CD with automated tests, rollbacks stopped, weekly releases.
-- **Earlier:** backend at Claustrophobia (admin pages from 2 min to under 2 s), Python at Legsy, five years of freelance web development.
+- **Defacta, Lead Engineer (Apr – Nov 2026).** AI fact-checking startup, team of seven, contract. Owned architecture, infrastructure, releases and the AI budget. Built the RAG pipeline and the first backend in about a month (FastAPI, Postgres), an LLM eval system and a gold dataset of 64 cases in English, Hebrew and Russian. Automated code review and merging with AI agents that escalate to a human. Set up monitoring and rollback for every production release on AWS.
+- **Adzz, Team Lead, previously Senior Software Engineer (Mar 2023 – Apr 2026).** Performance marketing company with a network of content websites. Promoted to Team Lead in five months; led six developers and kept writing code. Responsible for 12 internal projects, five of them built from scratch (Node.js, TypeScript, React). Code review, tests and CI/CD: rollbacks stopped, releases became weekly. Also built the team's MCP monorepo of AI tools.
+- **Earlier:** Software Engineer at Claustrophobia, an international escape room network (booking system, admin panel, online store; key admin pages from 2 minutes to under 2 seconds). Python Developer at Legsy (Telegram bots). Before that, freelance web development.
 
 ## Other projects
 
 | Project | What it is |
 | --- | --- |
-| Family AI assistant (private) | Claude agents, a Telegram bot and my own MCP server with hybrid search (keywords plus embeddings in Postgres with pgvector). Since Nov 2026 it handles our family's tasks, bills and documents (760+ tasks, 290+ documents). |
+| Family AI assistant (private) | In daily use: Claude agents run the tasks and documents of my family. My own agent harness with an MCP server, hooks that block unapproved actions, and CI tests; agentic RAG with hybrid search, so each agent loads only what its task needs. |
 | [llama.cpp on ARM Mali](https://github.com/igor-markin/llama-cpp-opencl-mali) | An OpenCL backend patch with my own Q8_0 matrix kernel, about 6× faster than the stock one, and [a shim](https://github.com/igor-markin/mali-opencl-hybris) that lets Linux programs use the Android GPU driver (C). |
 | [Hebrew frequency list 2026](https://github.com/igor-markin/hebrew-frequency-list-2026) | The top 3,000 word families of modern Hebrew, counted over 194 million words with DictaBERT lemmas. |
 
@@ -49,7 +49,7 @@ Most of my production work lives in private company repositories.
 
 ## Skills
 
-- **AI:** LLM APIs (OpenAI, Anthropic, Google, Mistral, Cerebras; OpenRouter), AI agents, MCP, model evaluation and selection, LLM cost optimization, error analysis, RAG, embeddings, hybrid search
+- **AI:** LLM APIs (OpenAI, Anthropic, Google, Mistral, Cerebras; OpenRouter), AI agents, RAG, LLM evals, harness, context and prompt engineering, embeddings, vector DB, MCP, Claude Code, Codex
 - **On-device AI:** streaming ASR (Zipformer), machine translation, llama.cpp, MLX
 - **Backend:** Python, FastAPI, Django, Celery, Node.js, GraphQL, PostgreSQL, pgvector, Supabase, Redis
 - **Also:** TypeScript, React, Electron, Kotlin (Android), Chrome extensions, Playwright, Docker, GitHub Actions, AWS, Linux
