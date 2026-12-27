@@ -10,10 +10,6 @@ Six years in product teams, Python and TypeScript. Looking for a hands-on role i
 Israel · hybrid or remote · [LinkedIn](https://www.linkedin.com/in/markin-pro/)
 Russian (native) · English (working language at Adzz) · Hebrew (basic)
 
-**Demo (1:10):** a real call to a clinic's phone menu, translated on an Android phone at real speed. The video is in English; the app translates Hebrew into Russian. Music made with Google Gemini.
-
-https://github.com/user-attachments/assets/5eca9301-5a1f-4a70-8ba3-2117b323af90
-
 ## Flagship project: Tirgum
 
 A translator for live phone calls and meetings that runs fully on my own devices (Mac and Android): no cloud, no paid APIs. I built it after a phone call in Hebrew got me the wrong doctor.
